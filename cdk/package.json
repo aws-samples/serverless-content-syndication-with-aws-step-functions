@@ -12,7 +12,7 @@
     "cdk": "cdk"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.266.0",
+    "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1",
     "source-map-support": "^0.5.21"
   },
@@ -20,12 +20,19 @@
     "@eslint/js": "^10.0.1",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.3.0",
-    "aws-cdk": "^2.1138.0",
-    "eslint": "^10.9.1",
-    "jest": "^30.4.2",
+    "aws-cdk": "^2.1149.0",
+    "eslint": "^10.16.0",
+    "jest": "^30.5.2",
     "ts-jest": "^29.4.12",
     "ts-node": "^10.9.2",
     "typescript": "~5.9.3",
-    "typescript-eslint": "^8.68.0"
+    "typescript-eslint": "^8.74.0"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "test-exclude": {
+      ".": "^8.0.0",
+      "minimatch": "^11.0.10"
+    }
   }
 }
